@@ -1,0 +1,1 @@
+-- Script de la base de datos (MySQL Workbench)
