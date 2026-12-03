@@ -1,2 +1,5 @@
-# Emmanuel es responsable de revisar todo el codigo
+# Emmanuel es el unico responsable de aprobar los cambios
 * @EmmanuelArre
+
+# Protege tambien este archivo
+/.github/CODEOWNERS @EmmanuelArre
